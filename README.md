@@ -98,9 +98,3 @@ src/
 ## ⚠️ Disclaimer
 This application is for educational/hackathon purposes. It is NOT a substitute for professional medical advice. Always consult a qualified healthcare provider.
 
----
-
-## 🏆 Hackathon Tips
-- **Demo flow**: Enter 2-3 symptoms → Show AI analysis → Show doctor finder → Show emergency mode
-- **Pitch**: "1.4B people, 1 doctor per 834 patients — MedAssist AI bridges the gap"
-- **Highlight**: Hindi language support for rural India use case
